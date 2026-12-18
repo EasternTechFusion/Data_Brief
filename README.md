@@ -1,4 +1,4 @@
-# Data_Brief: hourly and daily vapor pressure deficit (VPD) from an IoT station, ERA5-Land and ERA5, with NDVI
+# hourly and daily vapor pressure deficit (VPD) from an IoT station, ERA5-Land and ERA5, with NDVI
 
 Dataset accompanying the *Data in Brief* article **"Hourly and daily vapor pressure deficit from an IoT weather station and the ERA5 and ERA5-Land reanalyses for vegetation-index studies"** (Mueanchamnong and Thongnim, Department of Mathematics, Faculty of Science, Burapha University, Thailand).
 
